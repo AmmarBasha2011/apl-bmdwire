@@ -2,7 +2,7 @@
   "name": "bmdwire",
   "package": "bmdwire",
   "version": "1.0.0",
-  "title": "مكتبة bmdwire — مكتبة atemwire للغة APL للغة APL",
+  "title": "مكتبة bmdwire للغة APL",
   "description": "مكتبة atemwire للغة APL. كلمات عربية للغة APL تلف حزمة atemwire.",
   "entry": "bmdwire_funcs.py",
   "license": "PSF-2.0",
