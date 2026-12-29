@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة bmdwire للغة APL
 
 مكتبة atemwire للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `atemwire`.
